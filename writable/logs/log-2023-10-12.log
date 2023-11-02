@@ -1,0 +1,102 @@
+CRITICAL - 2023-10-12 23:10:03 --> Class "App\Controllers\ModeloNoticia" not found
+in APPPATH\Controllers\ControladorNoticias.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\ControladorNoticias->index()
+ 2 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNoticias))
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\PROYECTO CM\\api-noticias\\public\\index.php')
+CRITICAL - 2023-10-12 23:10:24 --> Class "App\Controllers\ModeloNoticia" not found
+in APPPATH\Controllers\ControladorNoticias.php on line 17.
+ 1 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\ControladorNoticias->index()
+ 2 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNoticias))
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\PROYECTO CM\\api-noticias\\public\\index.php')
+ERROR - 2023-10-12 23:10:53 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('localhost', 'root', 'root', 'noticias', 3306, '', 0)
+#1 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\app\Controllers\ControladorNoticias.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(919): App\Controllers\ControladorNoticias->index()
+#8 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNoticias))
+#9 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacL...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\app\Controllers\ControladorNoticias.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(919): App\Controllers\ControladorNoticias->index()
+#7 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNoticias))
+#8 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacL...')
+#11 {main}
+CRITICAL - 2023-10-12 23:10:53 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `noticias`', [], false)
+ 3 SYSTEMPATH\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\ControladorNoticias.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\ControladorNoticias->index()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNoticias))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\PROYECTO CM\\api-noticias\\public\\index.php')
+ERROR - 2023-10-12 23:13:05 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('localhost', 'root', 'root', 'noticias', 3306, '', 0)
+#1 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\app\Controllers\ControladorNoticias.php(18): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(919): App\Controllers\ControladorNoticias->index()
+#8 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNoticias))
+#9 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacL...')
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\app\Controllers\ControladorNoticias.php(18): CodeIgniter\BaseModel->findAll()
+#6 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(919): App\Controllers\ControladorNoticias->index()
+#7 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNoticias))
+#8 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\public\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\IsaacLozoya\Desktop\PROYECTO CM\api-noticias\system\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacL...')
+#11 {main}
+CRITICAL - 2023-10-12 23:13:05 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1615): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `noticias`', [], false)
+ 3 SYSTEMPATH\Model.php(237): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(624): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\ControladorNoticias.php(18): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(919): App\Controllers\ControladorNoticias->index()
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ControladorNoticias))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\PROYECTO CM\\api-noticias\\public\\index.php')
