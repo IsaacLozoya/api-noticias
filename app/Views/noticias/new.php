@@ -20,31 +20,31 @@ $this->section('title') ?> Crear Nueva Noticia <?= $this->endSection()?>
                                 <h5 class="card-title">Crear Noticia</h5>
                                 <div class="form-group mb-3">
                                     <label class="form-label">Titulo</label>
-                                    <input type="text" class="form-control" name="titulo" placeholder="Titulo de la noticia" />
+                                    <input type="text" class="form-control" name="titulo" placeholder="Titulo de la noticia" required/>
                                 </div>
                                 <div class="form-group mb-3">
                                     <label class="form-label">Descripcion</label>
-                                    <input type="text" class="form-control" name="descripcion" placeholder="Descripcion de la noticia" />
+                                    <input type="text" class="form-control" name="descripcion" placeholder="Descripcion de la noticia" required/>
                                 </div>
                                 <div class="form-group mb-3">
                                     <label class="form-label">Autor</label>
-                                    <input type="text" class="form-control" name="autor" placeholder="Autor de la noticia" />
+                                    <input type="text" class="form-control" name="autor" placeholder="Autor de la noticia" required/>
                                 </div>
                                 <div class="form-group mb-3">
                                     <label class="form-label">Enlace Imagen</label>
-                                    <input type="text" class="form-control" name="enlace_imagen" placeholder="Url de imagen " />
+                                    <input type="text" class="form-control" name="enlace_imagen" placeholder="Url de imagen " required/>
                                 </div>
                                 <div class="form-group mb-3">
                                     <label class="form-label">Enlace Noticia</label>
-                                    <input type="text" class="form-control" name="enlace_noticia" placeholder="Url noticia" />
+                                    <input type="text" class="form-control" name="enlace_noticia" placeholder="Url noticia" required/>
                                 </div>
                                 <div class="form-group mb-3">
                                     <label class="form-label">Id Categoria</label>
-                                    <input type="text" class="form-control" name="id_categoria" placeholder=" Id categoria " />
+                                    <input type="text" class="form-control" name="id_categoria" placeholder=" Id categoria " required />
                                 </div>
                                 <div class="form-group mb-3">
                                     <label class="form-label">Etiquetas</label>
-                                    <input type="text" class="form-control" name="etiquetas" placeholder="Etiquetas " />
+                                    <input type="text" class="form-control" name="etiquetas" placeholder="Etiquetas " required/>
                                 </div>
                                 <button type="submit" class="btn btn-success">Guardar Noticia</button>
                             </div>

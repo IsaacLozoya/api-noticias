@@ -208,3 +208,31 @@ WARNING - 2023-11-06 17:02:47 --> [DEPRECATED] Creation of dynamic property App\
  3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
  4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
  5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\api-noticiasV1.0\\public\\index.php')
+INFO - 2023-11-06 17:04:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2023-11-06 17:04:24 --> [DEPRECATED] Creation of dynamic property App\Controllers\NoticiasController::$session is deprecated in APPPATH\Controllers\NoticiasController.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\NoticiasController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\api-noticiasV1.0\\public\\index.php')
+INFO - 2023-11-06 17:04:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2023-11-06 17:04:25 --> [DEPRECATED] Creation of dynamic property App\Controllers\NoticiasController::$session is deprecated in APPPATH\Controllers\NoticiasController.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\NoticiasController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\api-noticiasV1.0\\public\\index.php')
+INFO - 2023-11-06 17:04:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2023-11-06 17:04:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\NoticiasController::$session is deprecated in APPPATH\Controllers\NoticiasController.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\NoticiasController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\api-noticiasV1.0\\public\\index.php')
+INFO - 2023-11-06 17:04:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2023-11-06 17:04:42 --> [DEPRECATED] Creation of dynamic property App\Controllers\NoticiasController::$session is deprecated in APPPATH\Controllers\NoticiasController.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(891): App\Controllers\NoticiasController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(485): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\Users\\IsaacLozoya\\Desktop\\api-noticiasV1.0\\public\\index.php')
