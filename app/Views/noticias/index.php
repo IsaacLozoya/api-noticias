@@ -15,7 +15,7 @@
 <div class="row py-2">
     <div class="col-xl-12">
         <?php 
-        if(session()->getFlashdata('succes')):?>
+        if(session()->getFlashdata('success')):?>
             <div class="alert alert-success alert-dismissible">
                 <button type="button" class="btn-close" data-bs-dismiss="alert">&times;</button>
                 <?php echo session()->getFlashdata('success')?>
@@ -88,7 +88,7 @@
     function deleteNoticia(formId){
         let confirm = window.confirm('¿Seguro que quiere eliminar la noticia?');
         if(confirm){
-            document.getElementById(formId).submit;
+            document.getElementById(formId).submit();
         }
     }
 </script>
