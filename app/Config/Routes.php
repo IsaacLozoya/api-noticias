@@ -11,9 +11,9 @@ $routes->get('/', 'Home::index');
 //CRUD
 
 $routes->get('noticias', 'NoticiasController::index'); 
-$routes->get('noticias/new','NoticiasController:new'); 
+$routes->get('noticias/new','NoticiasController::new'); 
 $routes->post('noticias','NoticiasController::create');
 $routes->get('noticias/(:num)', 'NoticiasController::show/$1');
-$routes->get('noticias/edit/(:num)','NoticiasController::edit');
+$routes->get('noticias/edit/(:num)','NoticiasController::edit/$1');
 $routes->put('noticias/(:num)','NoticiasController::update/$1');
-$routes->delete('noticias/(:nun)', 'NoticiasController::delete/$1');
+$routes->delete('noticias/(:num)', 'NoticiasController::delete/$1');

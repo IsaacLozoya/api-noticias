@@ -1,6 +1,6 @@
 <?= $this->extend('layouts/base_layout'); ?>
 
-<?php $this->section('title'); ?> Lista de Noticias <?php $this->endSection(); ?>
+<?php $this->section('title'); ?> Listado de Noticias <?php $this->endSection(); ?>
 
 <?= $this->section('content'); ?>
 
@@ -14,6 +14,18 @@
 
 <div class="row py-2">
     <div class="col-xl-12">
+        <?php 
+        if(session()->getFlashdata('succes')):?>
+            <div class="alert alert-success alert-dismissible">
+                <button type="button" class="btn-close" data-bs-dismiss="alert">&times;</button>
+                <?php echo session()->getFlashdata('success')?>
+            </div>
+        <?php elseif(session()->getFlashdata('failed')):?>
+            <div class="alert alert-danger alert-dismissible">
+                <button type="button" class="btn-close" data-bs-dismiss="alert">&times;</button>
+                <?php echo session()->getFlashdata('failed')?>
+            </div>
+        <?php endif; ?>
         <div class="card">
             <div class="card-header">
                 <h5 class="card-title">Noticias</h5>
@@ -51,6 +63,10 @@
                                         <td class="align-self-stretch">
                                             <a href="<?= base_url('noticias/' . $noticia['id_noticia']) ?>" class="btn btn-sm btn-info mx-1" title="Mostrar"><i class="bi bi-info-square"></i></a>
                                             <a href="<?= base_url('noticias/edit/' . $noticia['id_noticia']) ?>" class="btn btn-sm btn-success mx-1" title="Editar"><i class="bi bi-pencil-square"></i></a>
+                                            <form class="display-none" method="post" action="<?=base_url('noticias/'.$noticia['id_noticia']) ?>" id="deleteNoticia<?=$noticia['id_noticia']?>">
+                                            <input type="hidden" name="_method" value="DELETE"/>
+                                                <a href="javascript:void(0)" onclick="deleteNoticia('deleteNoticia<?=$noticia['id_noticia']?>')" class="btn btn-sm btn-danger" title="Eliminar"><i class="bi bi-trash"></i></a>
+                                            </form>
                                         </td>
                                     </tr>
                                 <?php endforeach; ?>
@@ -68,7 +84,14 @@
         </div>
     </div>
 </div>
-
+<script>
+    function deleteNoticia(formId){
+        let confirm = window.confirm('¿Seguro que quiere eliminar la noticia?');
+        if(confirm){
+            document.getElementById(formId).submit;
+        }
+    }
+</script>
 <style>
     .desbordes {
         max-width: 200px;

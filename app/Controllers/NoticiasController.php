@@ -15,7 +15,7 @@ class NoticiasController extends BaseController
     }
     public function index()
     {
-        $noticias = $this->modeloNoticias->orderBy('id_noticia','desc')->findall();
+        $noticias = $this->modeloNoticias->orderBy('id_noticia','asc')->findall();
         return view('noticias/index',compact('noticias'));
     }
 
@@ -35,6 +35,18 @@ class NoticiasController extends BaseController
     }
 
     public function create(){
+        $this->modeloNoticias->save([
+            'titulo'=> $this->request->getVar('titulo'),
+            'descripcion'=> $this->request->getVar('descripcion'),
+            'autor'=> $this->request->getVar('autor'),
+            'enlace_imagen'=> $this->request->getVar('enlace_imagen'),
+            'enlace_noticia'=> $this->request->getVar('enlace_noticia'),
+            'id_categoria'=> $this->request->getVar('id_categoria'),
+            'etiquetas'=> $this->request->getVar('etiquetas')
+        ]);
+
+        session()->setFlashdata('success','Se agregó una nueva noticia');
+        return redirect()->to(site_url('/noticias'));
 
     }
 
@@ -50,10 +62,26 @@ class NoticiasController extends BaseController
     }
 
     public function update($id = null){
+        $this->modeloNoticias->save([
+            'id_noticia' => $id,
+            'titulo'=> $this->request->getVar('titulo'),
+            'descripcion'=> $this->request->getVar('descripcion'),
+            'autor'=> $this->request->getVar('autor'),
+            'enlace_imagen'=> $this->request->getVar('enlace_imagen'),
+            'enlace_noticia'=> $this->request->getVar('enlace_noticia'),
+            'id_categoria'=> $this->request->getVar('id_categoria'),
+            'etiquetas'=> $this->request->getVar('etiquetas')
+        ]);
+
+        session()->setFlashdata('success','Se actualizó la noticia');
+        return redirect()->to(site_url('/noticias'));
 
     }
 
     public function delete($id = null){
+        $this->modeloNoticias->delete($id);
+        session()->setFlashdata('success','Noticia Eliminada');
+        return redirect()->to(base_url('/noticias'));
 
     }
 
